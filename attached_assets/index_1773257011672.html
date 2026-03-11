@@ -1,0 +1,325 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lama — Software Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Fixed tech background canvas -->
+<canvas id="bg-canvas"></canvas>
+
+<header id="header">
+  <a href="#main" class="logo">LA<span>MA</span></a>
+  <nav id="nav">
+    <a href="#main">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+    <a href="#tools">Tools</a><a href="#projects">Projects</a>
+    <a href="#certificates">Certificates</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+</header>
+
+<!-- ══ HERO ══════════════════════════════════════════ -->
+<section id="main" class="dark-section">
+  <div class="hero-content">
+    <div class="hero-tag" data-anim="fade-up"><span class="dot"></span> Available for opportunities</div>
+    <h1 data-anim="fade-up" data-delay="80">
+      <span class="hi">Hi, I'm</span>
+      <span class="name">Lama</span>
+      <span class="role" id="typewriter"></span><span class="cursor"></span>
+    </h1>
+    <p class="hero-desc" data-anim="fade-up" data-delay="160">
+      I design and build reliable software solutions with a focus on clean code, usability, and continuous learning.
+    </p>
+    <div class="hero-actions" data-anim="fade-up" data-delay="240">
+      <a href="#projects" class="btn btn-primary"><i class="fa-solid fa-eye"></i> View My Work</a>
+      <!-- Replace "your-cv.pdf" with your actual filename -->
+      <a href="your-cv.pdf" download="Lama_Suliman_CV.pdf" class="btn btn-download"><i class="fa-solid fa-download"></i> Download CV</a>
+      <a href="#contact" class="btn btn-outline"><i class="fa-solid fa-paper-plane"></i> Contact Me</a>
+    </div>
+    <div class="hero-socials" data-anim="fade-up" data-delay="320">
+      <a href="https://github.com/lamasuli" target="_blank"><i class="fa-brands fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/lama-al-shehri-25b3b43a6" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ ABOUT ══════════════════════════════════════════ -->
+<section id="about" class="mid-section">
+  <span class="section-eyebrow" data-anim="fade-up">Who I Am</span>
+  <h2 class="section-title" data-anim="fade-up" data-delay="80">About <span>Me</span></h2>
+  <div class="about-grid">
+    <div class="about-text">
+      <p data-anim="fade-right" data-delay="0"><strong>I'm a Software Engineering student</strong> with a strong interest in building practical, well-structured, and user-focused applications.</p>
+      <p data-anim="fade-right" data-delay="80">My experience includes web and mobile development, UI/UX design, and data visualization. I enjoy transforming ideas into real products while following modern development practices.</p>
+      <p data-anim="fade-right" data-delay="160">I'm continuously improving my skills, exploring new technologies, and working on projects that strengthen both my technical and problem-solving abilities.</p>
+      <div class="about-stats">
+        <div class="stat-box" data-anim="scale-up" data-delay="0"><div class="stat-val">4.5/5</div><div class="stat-lbl">GPA</div></div>
+        <div class="stat-box" data-anim="scale-up" data-delay="80"><div class="stat-val">2027</div><div class="stat-lbl">Graduation</div></div>
+        <div class="stat-box" data-anim="scale-up" data-delay="160"><div class="stat-val">4+</div><div class="stat-lbl">Projects</div></div>
+        <div class="stat-box" data-anim="scale-up" data-delay="240"><div class="stat-val">3</div><div class="stat-lbl">Certificates</div></div>
+      </div>
+    </div>
+    <div>
+      <div class="about-card" data-anim="fade-left" data-delay="0">
+        <h3>📋 Details</h3>
+        <div class="detail-row"><span class="detail-label">Major</span><span class="detail-value">Software Engineering</span></div>
+        <div class="detail-row"><span class="detail-label">GPA</span><span class="detail-value">4.5 / 5.0</span></div>
+        <div class="detail-row"><span class="detail-label">Graduation</span><span class="detail-value">2027</span></div>
+        <div class="detail-row"><span class="detail-label">Location</span><span class="detail-value">Jeddah, Saudi Arabia</span></div>
+      </div>
+      <div class="courses-wrap" data-anim="fade-left" data-delay="120" style="margin-top:20px;">
+        <h3>University Courses</h3>
+        <div class="tags">
+          <span class="tag">Data Structures</span><span class="tag">Algorithms</span>
+          <span class="tag">Operating Systems</span><span class="tag">Computer Networks</span>
+          <span class="tag">Databases</span><span class="tag">OOP</span>
+          <span class="tag">Web Development</span><span class="tag">Software Engineering</span>
+          <span class="tag">Software Architecture</span><span class="tag">Software Design</span>
+          <span class="tag">Project Management</span><span class="tag">Discrete Math</span>
+          <span class="tag">Digital Logic</span><span class="tag">HCI</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SKILLS ══════════════════════════════════════════ -->
+<section id="skills" class="dark-section">
+  <span class="section-eyebrow" data-anim="fade-up">What I Know</span>
+  <h2 class="section-title" data-anim="fade-up" data-delay="80">Technical <span>Skills</span></h2>
+  <p class="section-sub" data-anim="fade-up" data-delay="160"></p>
+  <div class="skills-grid">
+    <div class="skill-card" data-anim="scale-center" data-delay="0">
+      <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+      <h3>Programming Languages</h3>
+      <div class="badges"><span class="badge">Java</span><span class="badge">Python</span><span class="badge">C</span><span class="badge">SQL</span><span class="badge">Dart</span></div>
+    </div>
+    <div class="skill-card" data-anim="scale-center" data-delay="100">
+      <div class="skill-icon"><i class="fa-solid fa-window-restore"></i></div>
+      <h3>Web Development</h3>
+      <div class="badges"><span class="badge">HTML</span><span class="badge">CSS</span><span class="badge">JavaScript</span><span class="badge">React</span></div>
+    </div>
+    <div class="skill-card" data-anim="scale-center" data-delay="200">
+      <div class="skill-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+      <h3>Mobile & UI/UX</h3>
+      <div class="badges"><span class="badge">Flutter</span><span class="badge">Figma</span><span class="badge">UI/UX Design</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TOOLS ══════════════════════════════════════════ -->
+<section id="tools" class="mid-section">
+  <span class="section-eyebrow" data-anim="fade-up">My Stack</span>
+  <h2 class="section-title" data-anim="fade-up" data-delay="80">Tools & <span>Technologies</span></h2>
+  <p class="section-sub" data-anim="fade-up" data-delay="140">Tools I use to design, develop, automate, and analyze solutions.</p>
+
+  <!-- Category tabs -->
+  <div class="tool-tabs" data-anim="fade-up" data-delay="200">
+    <button class="tool-tab active" data-cat="all">All</button>
+    <button class="tool-tab" data-cat="design">Design</button>
+    <button class="tool-tab" data-cat="dev">Development</button>
+    <button class="tool-tab" data-cat="data">Data</button>
+    <button class="tool-tab" data-cat="collab">Collaboration</button>
+  </div>
+
+  <!-- Presentation stage -->
+  <div class="tool-stage" id="tool-stage">
+
+    <!-- Design -->
+    <div class="tool-group" data-group="design" style="margin-bottom:36px;">
+      <div class="tool-cat-label">Design</div>
+      <div class="tool-strip">
+        <div class="tool-pill" data-cat="design"><i class="fa-brands fa-figma pill-icon"></i><div class="pill-text"><span class="pill-name">Figma</span><span class="pill-cat">UI / UX Design</span></div></div>
+        <div class="tool-pill" data-cat="design"><i class="fa-solid fa-diagram-project pill-icon"></i><div class="pill-text"><span class="pill-name">Lucidchart</span><span class="pill-cat">System Diagrams</span></div></div>
+      </div>
+    </div>
+
+    <!-- Development -->
+    <div class="tool-group" data-group="dev" style="margin-bottom:36px;">
+      <div class="tool-cat-label">Development</div>
+      <div class="tool-strip">
+        <div class="tool-pill" data-cat="dev"><i class="fa-brands fa-android pill-icon"></i><div class="pill-text"><span class="pill-name">Android Studio</span><span class="pill-cat">Mobile Dev</span></div></div>
+        <div class="tool-pill" data-cat="dev"><i class="fa-brands fa-python pill-icon"></i><div class="pill-text"><span class="pill-name">Python</span><span class="pill-cat">Scripting</span></div></div>
+        <div class="tool-pill" data-cat="dev"><i class="fa-brands fa-js pill-icon"></i><div class="pill-text"><span class="pill-name">JavaScript</span><span class="pill-cat">Frontend</span></div></div>
+        <div class="tool-pill" data-cat="dev"><i class="fa-brands fa-react pill-icon"></i><div class="pill-text"><span class="pill-name">React</span><span class="pill-cat">Web Apps</span></div></div>
+        <div class="tool-pill" data-cat="dev"><i class="fa-solid fa-database pill-icon"></i><div class="pill-text"><span class="pill-name">Firebase</span><span class="pill-cat">Backend / DB</span></div></div>
+        <div class="tool-pill" data-cat="dev"><i class="fa-brands fa-node-js pill-icon"></i><div class="pill-text"><span class="pill-name">Node.js</span><span class="pill-cat">Server Side</span></div></div>
+      </div>
+    </div>
+
+    <!-- Data -->
+    <div class="tool-group" data-group="data" style="margin-bottom:36px;">
+      <div class="tool-cat-label">Data</div>
+      <div class="tool-strip">
+        <div class="tool-pill" data-cat="data"><i class="fa-solid fa-file-excel pill-icon"></i><div class="pill-text"><span class="pill-name">Excel</span><span class="pill-cat">Data Analysis</span></div></div>
+        <div class="tool-pill" data-cat="data"><i class="fa-solid fa-chart-bar pill-icon"></i><div class="pill-text"><span class="pill-name">Power BI</span><span class="pill-cat">Dashboards</span></div></div>
+      </div>
+    </div>
+
+    <!-- Collaboration -->
+    <div class="tool-group" data-group="collab">
+      <div class="tool-cat-label">Collaboration</div>
+      <div class="tool-strip">
+        <div class="tool-pill" data-cat="collab"><i class="fa-brands fa-slack pill-icon"></i><div class="pill-text"><span class="pill-name">Slack</span><span class="pill-cat">Team Communication</span></div></div>
+        <div class="tool-pill" data-cat="collab"><i class="fa-brands fa-github pill-icon"></i><div class="pill-text"><span class="pill-name">GitHub</span><span class="pill-cat">Version Control</span></div></div>
+      </div>
+    </div>
+
+  </div><!-- /tool-stage -->
+</section>
+
+<!-- ══ PROJECTS ══════════════════════════════════════ -->
+<!--
+  ADD PROJECT: copy one .project-item and edit content
+-->
+<section id="projects" class="dark-section">
+  <span class="section-eyebrow" data-anim="fade-up">What I Built</span>
+  <h2 class="section-title" data-anim="fade-up" data-delay="80">Featured <span>Projects</span></h2>
+  <p class="section-sub" data-anim="fade-up" data-delay="160"></p>
+  <div class="projects-grid">
+
+    <div class="project-item" data-anim="scale-center" data-delay="0">
+      <div class="project-thumb">
+        <img src="b/8.png" alt="Fit-B" onerror="this.parentElement.innerHTML='<i class=\'fa-solid fa-mobile-screen\'></i>';this.parentElement.classList.add('placeholder');">
+        <span class="project-tag">UI/UX · Figma</span>
+      </div>
+      <div class="project-body">
+        <h3>Fit-B</h3>
+        <p>AI-Powered nutrition and fitness app using Figma. Personalized meal plans, workout tracking, and AI-based recommendations.</p>
+      </div>
+      <div class="project-footer">
+        <div class="project-techs"><span class="tech-pill">Figma</span><span class="tech-pill">AI</span></div>
+        <a href="https://www.figma.com/proto/tRYklMxN6NkzpXnaWZzCTl/Fit-B?node-id=52-60&t=7ajxI7HDNGx7r9CG-1&starting-point-node-id=52%3A60" target="_blank" class="project-link">View <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      </div>
+    </div>
+
+    <div class="project-item" data-anim="scale-center" data-delay="100">
+      <div class="project-thumb">
+        <img src="b/6.png" alt="Excel HR Dashboard" onerror="this.parentElement.innerHTML='<i class=\'fa-solid fa-chart-pie\'></i>';this.parentElement.classList.add('placeholder');">
+        <span class="project-tag">Data · Excel</span>
+      </div>
+      <div class="project-body">
+        <h3>Excel HR Dashboard</h3>
+        <p>Interactive HR dashboard for employee data visualization, performance tracking, and retention metrics.</p>
+      </div>
+      <div class="project-footer">
+        <div class="project-techs"><span class="tech-pill">Excel</span><span class="tech-pill">Analytics</span></div>
+        <span class="project-link-ghost">Coming soon</span>
+      </div>
+    </div>
+
+    <div class="project-item" data-anim="scale-center" data-delay="200">
+      <div class="project-thumb">
+        <img src="b/1.jpeg" alt="YourDesk" onerror="this.parentElement.innerHTML='<i class=\'fa-solid fa-laptop-code\'></i>';this.parentElement.classList.add('placeholder');">
+        <span class="project-tag">Mobile · Flutter</span>
+      </div>
+      <div class="project-body">
+        <h3>YourDesk</h3>
+        <p>Cross-platform mobile productivity app built with Flutter and Dart. Real-time backend powered by Firebase, team collaboration via Slack.</p>
+      </div>
+      <div class="project-footer">
+        <div class="project-techs"><span class="tech-pill">Flutter</span><span class="tech-pill">Firebase</span><span class="tech-pill">Dart</span></div>
+        <span class="project-link-ghost">Private repo</span>
+      </div>
+    </div>
+
+    <div class="project-item" data-anim="scale-center" data-delay="300">
+      <div class="project-thumb">
+        <img src="b/7.png" alt="Power BI Dashboard" onerror="this.parentElement.innerHTML='<i class=\'fa-solid fa-chart-line\'></i>';this.parentElement.classList.add('placeholder');">
+        <span class="project-tag">BI · Power BI</span>
+      </div>
+      <div class="project-body">
+        <h3>Power BI Dashboard</h3>
+        <p>Business performance dashboard with real-time sales, regional comparison, product profitability, and KPI indicators.</p>
+      </div>
+      <div class="project-footer">
+        <div class="project-techs"><span class="tech-pill">Power BI</span><span class="tech-pill">DAX</span></div>
+        <span class="project-link-ghost">Private</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══ CERTIFICATES ══════════════════════════════════ -->
+<section id="certificates" class="mid-section">
+  <span class="section-eyebrow" data-anim="fade-up">Credentials</span>
+  <h2 class="section-title" data-anim="fade-up" data-delay="80">Certificates & <span>Achievements</span></h2>
+  <p class="section-sub" data-anim="fade-up" data-delay="160"></p>
+  <div class="certs-grid">
+    <div class="cert-card" data-anim="fade-up" data-delay="0">
+      <div class="cert-banner"><img src="b/3.png" alt="Power BI"><i class="fa-solid fa-award cert-award"></i></div>
+      <div class="cert-body">
+        <h3>Data Analysis by Power BI</h3>
+        <p class="cert-issuer">Issued by Mnar / EDRAAK</p>
+        <p class="cert-date">2025</p>
+        <p class="cert-desc">Hands-on experience in analyzing data, building interactive dashboards, and generating business insights using Power BI.</p>
+        <a href="https://1drv.ms/b/c/74b7e2ad0347f7e3/IQB8dEd7EQ-NQ6BBBA8cT91KAXQf6mrrUbWrKANioHii1FY?e=6gOihD" target="_blank" class="cert-link">View Certificate <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+    <div class="cert-card" data-anim="fade-up" data-delay="100">
+      <div class="cert-banner"><img src="b/4.png" alt="Excel"><i class="fa-solid fa-award cert-award"></i></div>
+      <div class="cert-body">
+        <h3>Advanced Excel</h3>
+        <p class="cert-issuer">Issued by Mnar / EDRAAK</p>
+        <p class="cert-date">2025</p>
+        <p class="cert-desc">Data analysis, pivot tables, formulas, charts, conditional formatting, and automation techniques for data-driven decision-making.</p>
+        <a href="https://1drv.ms/b/c/74b7e2ad0347f7e3/IQBLYcILBcDyQr4V3acpfnsmAQkrlwmN4I8NfkP5Fvm4FvQ?e=X3d1Od" target="_blank" class="cert-link">View Certificate <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+    <div class="cert-card" data-anim="fade-up" data-delay="200">
+      <div class="cert-banner"><img src="b/5.png" alt="Agile"><i class="fa-solid fa-award cert-award"></i></div>
+      <div class="cert-body">
+        <h3>Agile Project Management</h3>
+        <p class="cert-issuer">Issued by EDRAAK</p>
+        <p class="cert-date">2025</p>
+        <p class="cert-desc">Agile principles, Scrum framework, and product backlog management to enhance team performance and drive organizational success.</p>
+        <a href="https://1drv.ms/b/c/74b7e2ad0347f7e3/IQA5Bw11bb5UQa8AMoOn-pMUAbvjzEZ3g9NrLN_JZChqefA?e=VdsuBB" target="_blank" class="cert-link">View Certificate <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CONTACT ══════════════════════════════════════ -->
+<section id="contact" class="dark-section">
+  <span class="section-eyebrow" data-anim="fade-up">Get In Touch</span>
+  <h2 class="section-title" data-anim="fade-up" data-delay="80">Let's <span>Connect</span></h2>
+  <p class="section-sub" data-anim="fade-up" data-delay="160"></p>
+  <div class="contact-grid">
+    <div class="contact-card" data-anim="scale-center" data-delay="0">
+      <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+      <h3>Email</h3>
+      <p><a href="/cdn-cgi/l/email-protection#c9a5a8a4a8e7bae7a8a5baa1aca1bba089aea4a8a0a5e7aaa6a4"><span class="__cf_email__" data-cfemail="cca0ada1ade2bfe2ada0bfa4a9a4bea58caba1ada5a0e2afa3a1">[email&#160;protected]</span></a></p>
+    </div>
+    <div class="contact-card" data-anim="scale-center" data-delay="100">
+      <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+      <h3>Phone</h3>
+      <p>+966 594477201</p>
+    </div>
+    <div class="contact-card" data-anim="scale-center" data-delay="200">
+      <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+      <h3>Location</h3>
+      <p>Jeddah, Saudi Arabia</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p class="footer-text">© 2026 Lama Suliman · Built with passion and code ❤️</p>
+  <div class="footer-socials">
+    <a href="https://github.com/lamasuli" target="_blank"><i class="fa-brands fa-github"></i></a>
+    <a href="https://www.linkedin.com/in/lama-al-shehri-25b3b43a6" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+  </div>
+</footer>
+
+
+<script src="main.js"></script>
+</body>
+</html>
